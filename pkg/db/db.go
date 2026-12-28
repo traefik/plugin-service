@@ -43,7 +43,7 @@ type PluginHash struct {
 	Verified *bool  `json:"verified,omitempty" bson:"verified"`
 }
 
-// Pagination holds information for requesting page.
+// Pagination holds information for requesting a page.
 type Pagination struct {
 	Start string
 	Size  int
